@@ -9,3 +9,9 @@ https://stackoverflow.com/a/46085465/3362993
 ```bash
 git filter-repo --path-glob '*/pb0*.csv' --invert-paths
 ```
+
+* Detect non-used functions with `pkgnet`:
+```r
+library(pkgnet)
+result <- CreatePackageReport('odem.data')
+```
